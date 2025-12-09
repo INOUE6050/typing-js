@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>Taiping Level Checker (JS版)</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <h1>Taiping Level Checker</h1>
+    <p>ブラウザ版タイピング速度チェッカー</p>
+
+    <!-- 入力フォーム -->
+    <section class="input-section">
+        <h2>結果入力</h2>
+        <div class="form-row">
+            <label for="timeInput">Time (min:sec)</label>
+            <input type="text" id="timeInput" placeholder="例: 1:30">
+        </div>
+        <div class="form-row">
+            <label for="textInput">Text</label>
+            <textarea id="textInput" rows="5" placeholder="ここに文章を貼り付ける or 打ち込む"></textarea>
+        </div>
+        <button id="calcButton">結果を計算する</button>
+        <p class="note">
+            ※改行は自動で無視して文字数をカウントします。
+        </p>
+    </section>
+
+    <!-- 結果表示 -->
+    <section class="result-section">
+        <h2>今回の結果</h2>
+        <div id="resultBox" class="result-box">
+            まだ結果はありません。
+        </div>
+    </section>
+
+    <!-- 履歴表示（メモリ上だけ） -->
+    <section class="history-section">
+        <h2>セッション内履歴（ブラウザを閉じると消えます）</h2>
+        <table id="historyTable">
+            <thead>
+            <tr>
+                <th>#</th>
+                <th>Date Time</th>
+                <th>Chars</th>
+                <th>Secs</th>
+                <th>Chars/Sec</th>
+                <th>Chars/3min</th>
+            </tr>
+            </thead>
+            <tbody>
+            <!-- JavaScript で行を追加する -->
+            </tbody>
+        </table>
+    </section>
+</div>
+
+<script src="main.js"></script>
+</body>
+</html>
