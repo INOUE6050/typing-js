@@ -16,6 +16,7 @@ class TypingMeasurement {
         const min = Number(minStr);
         const sec = Number(secStr);
         return min * 60 + sec;
+        
     }
 
     // 改行を除いて文字数を数える（Java の replaceAll("[\\r\\n]", "") 相当）
