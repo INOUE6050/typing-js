@@ -125,3 +125,8 @@ function formatDateTime(date) {
     const ss = String(date.getSeconds()).padStart(2, "0");
     return `${yyyy}/${mm}/${dd} ${hh}:${mi}:${ss}`;
 }
+
+// // 平均（3min）の計算
+// function calcAverageThreeMin(){
+//     if 
+// }
